@@ -1,0 +1,262 @@
+{
+    "Kerry": [
+        {
+            "operator": "Jonathan",
+            "no_of_tickets_handled": 286,
+            "failed_sla_tickets": 122,
+            "passed_sla_tickets": 164,
+            "avg_res_time": 149.23,
+            "percent_res_sla_pass": 57.34,
+            "no_of_open_tickets": 21
+        },
+        {
+            "operator": "Myers",
+            "no_of_tickets_handled": 269,
+            "failed_sla_tickets": 103,
+            "passed_sla_tickets": 166,
+            "avg_res_time": 142.41,
+            "percent_res_sla_pass": 61.71,
+            "no_of_open_tickets": 32
+        },
+        {
+            "operator": "Jennifer",
+            "no_of_tickets_handled": 268,
+            "failed_sla_tickets": 118,
+            "passed_sla_tickets": 150,
+            "avg_res_time": 152.19,
+            "percent_res_sla_pass": 55.97,
+            "no_of_open_tickets": 37
+        },
+        {
+            "operator": "Kingsley",
+            "no_of_tickets_handled": 237,
+            "failed_sla_tickets": 96,
+            "passed_sla_tickets": 141,
+            "avg_res_time": 148.99,
+            "percent_res_sla_pass": 59.49,
+            "no_of_open_tickets": 15
+        },
+        {
+            "operator": "Amelia",
+            "no_of_tickets_handled": 232,
+            "failed_sla_tickets": 95,
+            "passed_sla_tickets": 137,
+            "avg_res_time": 140.02,
+            "percent_res_sla_pass": 59.05,
+            "no_of_open_tickets": 24
+        },
+        {
+            "operator": "Brenda",
+            "no_of_tickets_handled": 216,
+            "failed_sla_tickets": 86,
+            "passed_sla_tickets": 130,
+            "avg_res_time": 149.37,
+            "percent_res_sla_pass": 60.19,
+            "no_of_open_tickets": 14
+        },
+        {
+            "operator": "Goodluck",
+            "no_of_tickets_handled": 215,
+            "failed_sla_tickets": 82,
+            "passed_sla_tickets": 133,
+            "avg_res_time": 141.78,
+            "percent_res_sla_pass": 61.86,
+            "no_of_open_tickets": 19
+        }
+    ],
+    "Seun": [
+        {
+            "operator": "Vitus",
+            "no_of_tickets_handled": 152,
+            "failed_sla_tickets": 55,
+            "passed_sla_tickets": 97,
+            "avg_res_time": 136.83,
+            "percent_res_sla_pass": 63.82,
+            "no_of_open_tickets": 14
+        },
+        {
+            "operator": "Paul",
+            "no_of_tickets_handled": 145,
+            "failed_sla_tickets": 68,
+            "passed_sla_tickets": 77,
+            "avg_res_time": 154.83,
+            "percent_res_sla_pass": 53.1,
+            "no_of_open_tickets": 13
+        },
+        {
+            "operator": "Segun",
+            "no_of_tickets_handled": 134,
+            "failed_sla_tickets": 58,
+            "passed_sla_tickets": 76,
+            "avg_res_time": 145.93,
+            "percent_res_sla_pass": 56.72,
+            "no_of_open_tickets": 18
+        },
+        {
+            "operator": "Sheg",
+            "no_of_tickets_handled": 122,
+            "failed_sla_tickets": 54,
+            "passed_sla_tickets": 68,
+            "avg_res_time": 153.48,
+            "percent_res_sla_pass": 55.74,
+            "no_of_open_tickets": 8
+        },
+        {
+            "operator": "Popoola",
+            "no_of_tickets_handled": 93,
+            "failed_sla_tickets": 39,
+            "passed_sla_tickets": 54,
+            "avg_res_time": 147.55,
+            "percent_res_sla_pass": 58.06,
+            "no_of_open_tickets": 7
+        },
+        {
+            "operator": "Ore",
+            "no_of_tickets_handled": 93,
+            "failed_sla_tickets": 49,
+            "passed_sla_tickets": 44,
+            "avg_res_time": 171.58,
+            "percent_res_sla_pass": 47.31,
+            "no_of_open_tickets": 15
+        },
+        {
+            "operator": "Kachi",
+            "no_of_tickets_handled": 87,
+            "failed_sla_tickets": 30,
+            "passed_sla_tickets": 57,
+            "avg_res_time": 136.56,
+            "percent_res_sla_pass": 65.52,
+            "no_of_open_tickets": 5
+        }
+    ],
+    "Victor": [
+        {
+            "operator": "Bola",
+            "no_of_tickets_handled": 426,
+            "failed_sla_tickets": 163,
+            "passed_sla_tickets": 263,
+            "avg_res_time": 146.81,
+            "percent_res_sla_pass": 61.74,
+            "no_of_open_tickets": 43
+        },
+        {
+            "operator": "John",
+            "no_of_tickets_handled": 415,
+            "failed_sla_tickets": 182,
+            "passed_sla_tickets": 233,
+            "avg_res_time": 154.74,
+            "percent_res_sla_pass": 56.14,
+            "no_of_open_tickets": 41
+        },
+        {
+            "operator": "Sherifat",
+            "no_of_tickets_handled": 408,
+            "failed_sla_tickets": 178,
+            "passed_sla_tickets": 230,
+            "avg_res_time": 152.16,
+            "percent_res_sla_pass": 56.37,
+            "no_of_open_tickets": 29
+        },
+        {
+            "operator": "Habeeb",
+            "no_of_tickets_handled": 397,
+            "failed_sla_tickets": 174,
+            "passed_sla_tickets": 223,
+            "avg_res_time": 149.49,
+            "percent_res_sla_pass": 56.17,
+            "no_of_open_tickets": 40
+        },
+        {
+            "operator": "Atiku",
+            "no_of_tickets_handled": 388,
+            "failed_sla_tickets": 156,
+            "passed_sla_tickets": 232,
+            "avg_res_time": 150.26,
+            "percent_res_sla_pass": 59.79,
+            "no_of_open_tickets": 33
+        },
+        {
+            "operator": "Sekina",
+            "no_of_tickets_handled": 380,
+            "failed_sla_tickets": 164,
+            "passed_sla_tickets": 216,
+            "avg_res_time": 151.39,
+            "percent_res_sla_pass": 56.84,
+            "no_of_open_tickets": 37
+        },
+        {
+            "operator": "Tunde",
+            "no_of_tickets_handled": 366,
+            "failed_sla_tickets": 155,
+            "passed_sla_tickets": 211,
+            "avg_res_time": 155.76,
+            "percent_res_sla_pass": 57.65,
+            "no_of_open_tickets": 31
+        }
+    ],
+    "Wale": [
+        {
+            "operator": "Sola",
+            "no_of_tickets_handled": 147,
+            "failed_sla_tickets": 56,
+            "passed_sla_tickets": 91,
+            "avg_res_time": 144.81,
+            "percent_res_sla_pass": 61.9,
+            "no_of_open_tickets": 14
+        },
+        {
+            "operator": "Bukky",
+            "no_of_tickets_handled": 118,
+            "failed_sla_tickets": 54,
+            "passed_sla_tickets": 64,
+            "avg_res_time": 155.65,
+            "percent_res_sla_pass": 54.24,
+            "no_of_open_tickets": 5
+        },
+        {
+            "operator": "Kola",
+            "no_of_tickets_handled": 113,
+            "failed_sla_tickets": 42,
+            "passed_sla_tickets": 71,
+            "avg_res_time": 130.47,
+            "percent_res_sla_pass": 62.83,
+            "no_of_open_tickets": 18
+        },
+        {
+            "operator": "Mary",
+            "no_of_tickets_handled": 95,
+            "failed_sla_tickets": 40,
+            "passed_sla_tickets": 55,
+            "avg_res_time": 156.33,
+            "percent_res_sla_pass": 57.89,
+            "no_of_open_tickets": 6
+        },
+        {
+            "operator": "Fola",
+            "no_of_tickets_handled": 85,
+            "failed_sla_tickets": 38,
+            "passed_sla_tickets": 47,
+            "avg_res_time": 141.79,
+            "percent_res_sla_pass": 55.29,
+            "no_of_open_tickets": 9
+        },
+        {
+            "operator": "Boye",
+            "no_of_tickets_handled": 65,
+            "failed_sla_tickets": 25,
+            "passed_sla_tickets": 40,
+            "avg_res_time": 132.54,
+            "percent_res_sla_pass": 61.54,
+            "no_of_open_tickets": 4
+        },
+        {
+            "operator": "Akin",
+            "no_of_tickets_handled": 46,
+            "failed_sla_tickets": 20,
+            "passed_sla_tickets": 26,
+            "avg_res_time": 160.26,
+            "percent_res_sla_pass": 56.52,
+            "no_of_open_tickets": 2
+        }
+    ]
+}
